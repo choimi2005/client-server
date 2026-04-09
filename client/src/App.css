@@ -1,0 +1,46 @@
+.header {
+
+  margin: 30px auto;
+}
+
+
+.header a {
+  font-family: var(--heading);
+  font-weight: 500;
+  color: var(--text-h);
+  text-decoration: none;
+  margin: 0 12px;
+  padding: 4px 8px;
+  border-radius: 4px;
+}
+
+/* 상품목록 스타일 */
+.product-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  padding: 20px;
+}
+
+.product-list table {
+  width: 80%;
+  margin: 10px auto;
+  border-collapse: collapse;
+}
+
+.product-list th, .product-list td {
+  border: 1px solid #ddd;
+  padding: 8px;
+  text-align: left;
+}
+
+.product-list th {
+  background-color: #f2f2f2;
+}
+
+
+
+.product-list thead {
+  background-color: #f2f2f2;
+}
